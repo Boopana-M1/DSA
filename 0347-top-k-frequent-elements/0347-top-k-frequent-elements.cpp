@@ -1,23 +1,33 @@
 class Solution {
 public:
     vector<int> topKFrequent(vector<int>& nums, int k) {
-        unordered_map<int,int>mpp;
-        for(int i:nums)
-        {
+        unordered_map<int, int> mpp;
+
+        // Step 1: Count frequency
+        for (int i : nums) {
             mpp[i]++;
         }
-        priority_queue<pair<int,int>,vector<pair<int,int>>,greater<pair<int,int>>>pq;
-        for(auto it:mpp)
-        {
-            pq.push({it.second,it.first});
-            if(pq.size()>k)pq.pop();
+
+        // Step 2: Create buckets
+        vector<vector<int>> bucket(nums.size() + 1);
+
+        for (auto it : mpp) {
+            bucket[it.second].push_back(it.first);
         }
-        vector<int>ans;
-        while(!pq.empty())
-        {
-            ans.push_back(pq.top().second);
-            pq.pop();
+
+        // Step 3: Collect k most frequent elements
+        vector<int> ans;
+
+        for (int i = nums.size(); i >= 1; i--) {
+            for (int num : bucket[i]) {
+                ans.push_back(num);
+
+                if (ans.size() == k) {
+                    return ans;
+                }
+            }
         }
+
         return ans;
     }
 };
