@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/Boopana-M1/DSA/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Boopana-M1/DSA/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Boopana-M1/DSA/tree/master/0242-valid-anagram) |
+| [0347-top-k-frequent-elements](https://github.com/Boopana-M1/DSA/tree/master/0347-top-k-frequent-elements) |
 | [0409-longest-palindrome](https://github.com/Boopana-M1/DSA/tree/master/0409-longest-palindrome) |
 | [0424-longest-repeating-character-replacement](https://github.com/Boopana-M1/DSA/tree/master/0424-longest-repeating-character-replacement) |
 | [0621-task-scheduler](https://github.com/Boopana-M1/DSA/tree/master/0621-task-scheduler) |
@@ -42,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/Boopana-M1/DSA/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Boopana-M1/DSA/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/Boopana-M1/DSA/tree/master/0242-valid-anagram) |
+| [0347-top-k-frequent-elements](https://github.com/Boopana-M1/DSA/tree/master/0347-top-k-frequent-elements) |
 | [0621-task-scheduler](https://github.com/Boopana-M1/DSA/tree/master/0621-task-scheduler) |
 ## Array
 |  |
@@ -54,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Boopana-M1/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0169-majority-element](https://github.com/Boopana-M1/DSA/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Boopana-M1/DSA/tree/master/0217-contains-duplicate) |
+| [0347-top-k-frequent-elements](https://github.com/Boopana-M1/DSA/tree/master/0347-top-k-frequent-elements) |
 | [0621-task-scheduler](https://github.com/Boopana-M1/DSA/tree/master/0621-task-scheduler) |
 | [0739-daily-temperatures](https://github.com/Boopana-M1/DSA/tree/master/0739-daily-temperatures) |
 | [0746-min-cost-climbing-stairs](https://github.com/Boopana-M1/DSA/tree/master/0746-min-cost-climbing-stairs) |
@@ -125,10 +128,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Boopana-M1/DSA/tree/master/0169-majority-element) |
+| [0347-top-k-frequent-elements](https://github.com/Boopana-M1/DSA/tree/master/0347-top-k-frequent-elements) |
 ## Counting
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Boopana-M1/DSA/tree/master/0169-majority-element) |
+| [0347-top-k-frequent-elements](https://github.com/Boopana-M1/DSA/tree/master/0347-top-k-frequent-elements) |
 | [0621-task-scheduler](https://github.com/Boopana-M1/DSA/tree/master/0621-task-scheduler) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
@@ -137,5 +142,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0347-top-k-frequent-elements](https://github.com/Boopana-M1/DSA/tree/master/0347-top-k-frequent-elements) |
 | [0621-task-scheduler](https://github.com/Boopana-M1/DSA/tree/master/0621-task-scheduler) |
+## Bucket Sort
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/Boopana-M1/DSA/tree/master/0347-top-k-frequent-elements) |
+## Quickselect
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/Boopana-M1/DSA/tree/master/0347-top-k-frequent-elements) |
 <!---LeetCode Topics End-->
