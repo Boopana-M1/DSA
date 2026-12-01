@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/Boopana-M1/DSA/tree/master/0020-valid-parentheses) |
 | [0044-wildcard-matching](https://github.com/Boopana-M1/DSA/tree/master/0044-wildcard-matching) |
 | [0049-group-anagrams](https://github.com/Boopana-M1/DSA/tree/master/0049-group-anagrams) |
+| [0079-word-search](https://github.com/Boopana-M1/DSA/tree/master/0079-word-search) |
 | [0127-word-ladder](https://github.com/Boopana-M1/DSA/tree/master/0127-word-ladder) |
 | [0242-valid-anagram](https://github.com/Boopana-M1/DSA/tree/master/0242-valid-anagram) |
 | [0409-longest-palindrome](https://github.com/Boopana-M1/DSA/tree/master/0409-longest-palindrome) |
@@ -52,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0036-valid-sudoku](https://github.com/Boopana-M1/DSA/tree/master/0036-valid-sudoku) |
 | [0042-trapping-rain-water](https://github.com/Boopana-M1/DSA/tree/master/0042-trapping-rain-water) |
 | [0049-group-anagrams](https://github.com/Boopana-M1/DSA/tree/master/0049-group-anagrams) |
+| [0079-word-search](https://github.com/Boopana-M1/DSA/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/Boopana-M1/DSA/tree/master/0090-subsets-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Boopana-M1/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0169-majority-element](https://github.com/Boopana-M1/DSA/tree/master/0169-majority-element) |
@@ -99,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Backtracking
 |  |
 | ------- |
+| [0079-word-search](https://github.com/Boopana-M1/DSA/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/Boopana-M1/DSA/tree/master/0090-subsets-ii) |
 ## Bit Manipulation
 |  |
@@ -124,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0036-valid-sudoku](https://github.com/Boopana-M1/DSA/tree/master/0036-valid-sudoku) |
+| [0079-word-search](https://github.com/Boopana-M1/DSA/tree/master/0079-word-search) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -152,4 +156,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/Boopana-M1/DSA/tree/master/0347-top-k-frequent-elements) |
+## Depth-First Search
+|  |
+| ------- |
+| [0079-word-search](https://github.com/Boopana-M1/DSA/tree/master/0079-word-search) |
 <!---LeetCode Topics End-->
