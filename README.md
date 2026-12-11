@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/Boopana-M1/DSA/tree/master/0217-contains-duplicate) |
 | [0347-top-k-frequent-elements](https://github.com/Boopana-M1/DSA/tree/master/0347-top-k-frequent-elements) |
 | [0621-task-scheduler](https://github.com/Boopana-M1/DSA/tree/master/0621-task-scheduler) |
+| [0704-binary-search](https://github.com/Boopana-M1/DSA/tree/master/0704-binary-search) |
 | [0739-daily-temperatures](https://github.com/Boopana-M1/DSA/tree/master/0739-daily-temperatures) |
 | [0746-min-cost-climbing-stairs](https://github.com/Boopana-M1/DSA/tree/master/0746-min-cost-climbing-stairs) |
 ## Two Pointers
@@ -168,4 +169,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0079-word-search](https://github.com/Boopana-M1/DSA/tree/master/0079-word-search) |
+## Binary Search
+|  |
+| ------- |
+| [0704-binary-search](https://github.com/Boopana-M1/DSA/tree/master/0704-binary-search) |
 <!---LeetCode Topics End-->
