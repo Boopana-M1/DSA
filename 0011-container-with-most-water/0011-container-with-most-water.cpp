@@ -20,7 +20,6 @@ public:
                 maxi = max(maxi,length*width);
                 right--;
             }
-            cout<<maxi<<" ";
         }
         return maxi;
     }
