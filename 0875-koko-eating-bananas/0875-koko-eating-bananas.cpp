@@ -5,8 +5,7 @@ public:
         int tot = 0;
         for(int i:piles)
         {
-           if(i<=bph)tot++;
-           else tot += ceil((double)i/bph);
+           tot += ceil((double)i/bph);
            if(tot>h)return 0;
         }
         return 1;
