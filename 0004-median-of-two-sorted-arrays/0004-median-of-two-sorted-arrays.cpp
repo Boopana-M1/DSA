@@ -1,29 +1,26 @@
 class Solution {
 public:
     double findMedianSortedArrays(vector<int>& nums1, vector<int>& nums2) {
-        if (nums1.size() > nums2.size())return findMedianSortedArrays(nums2, nums1);
-        int n = nums1.size();
-        int m = nums2.size();
-        int low = 0, high = n;
-        while (low <= high) {
-            int cut1 = (low + high) / 2;
-            int cut2 = (n + m + 1) / 2 - cut1; 
-            int left1  = (cut1 == 0) ? INT_MIN : nums1[cut1 - 1];
-            int right1 = (cut1 == n) ? INT_MAX : nums1[cut1];
-            int left2  = (cut2 == 0) ? INT_MIN : nums2[cut2 - 1];
-            int right2 = (cut2 == m) ? INT_MAX : nums2[cut2];
-            if (left1 <= right2 && left2 <= right1) {
-                if ((n + m) % 2 == 0)
-                    return (max(left1, left2) + min(right1, right2)) / 2.0;
-                return max(left1, left2);
+        if(nums1.size()>nums2.size())return findMedianSortedArrays(nums2,nums1);
+        int n1 = nums1.size();
+        int n2 = nums2.size();
+        int left = (n1+n2+1)/2;
+        int low=0,high=n1;
+        while(low<=high)
+        {
+            int m1 = low+(high-low)/2;
+            int m2 = left-m1;
+            int l1 = (m1==0)?INT_MIN:nums1[m1-1];
+            int r1 = (m1==n1)?INT_MAX:nums1[m1];
+            int l2 = (m2==0)?INT_MIN:nums2[m2-1];
+            int r2 = (m2==n2)?INT_MAX:nums2[m2];
+            if(l1<=r2 && l2<=r1){
+                if((n1+n2)%2==0)return (max(l1,l2)+min(r1,r2))/2.0;
+                else return max(l1,l2);
             }
-            else if (left1 > right2) {
-                high = cut1 - 1;
-            }
-            else {
-                low = cut1 + 1;
-            }
+            else if(l1<=r2)low=m1+1;
+            else high = m1-1;
         }
-        return 0.0;
+        return 0;
     }
 };
